@@ -107,7 +107,7 @@ public class ApplicazioneNegozio
 
         while (continua)
         {
-            Console.WriteLine("\n=== MENU UTENTE ===");
+            Console.WriteLine("\n=== MENU PASQUALE ANDREA ===");
             Console.WriteLine("1. Visualizza catalogo");
             Console.WriteLine("2. Aggiungi prodotto al carrello");
             Console.WriteLine("3. Visualizza carrello");
